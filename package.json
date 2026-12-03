@@ -3,11 +3,7 @@
   "version": "1.0.1",
   "private": true,
   "type": "module",
-<<<<<<< before updating
   "packageManager": "pnpm@12.23.0",
-=======
-  "packageManager": "pnpm@12.24.0",
->>>>>>> after updating
   "scripts": {
     "dev": "wrangler dev",
     "lint": "biome ci .",
@@ -21,11 +17,7 @@
     "@sentry/cloudflare": "^11.0.0"
   },
   "devDependencies": {
-<<<<<<< before updating
     "@biomejs/biome": "^2.5.13",
-=======
-    "@biomejs/biome": "^2.5.2",
->>>>>>> after updating
     "@cloudflare/workers-types": "^5.0.0",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
@@ -33,10 +25,6 @@
     "fast-check": "^4.10.0",
     "typescript": "^6.0.3",
     "vitest": "^5.0.0",
-<<<<<<< before updating
     "wrangler": "^4.149.0"
-=======
-    "wrangler": "^4.0.0"
->>>>>>> after updating
   }
 }
